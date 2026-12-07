@@ -18,3 +18,4 @@ cat /etc/hosts | while read ip nume
 do
     verifica_ip $nume $ip $dns
 done
+echo "Robert"
